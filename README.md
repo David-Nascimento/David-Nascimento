@@ -22,7 +22,7 @@
                               .
                               - Contact ——————————————————————————————————————————————————
                               . LinkedIn: ............................. david-nascimento26
-                              . Portfolio: .................... david-nascimento.github.io
+                              . Portfolio: ....................... qa-automation-portfolio
                               . GitHub: ................................. David-Nascimento
 ```
 
@@ -35,8 +35,9 @@
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| **QA-Playground** | Plataforma educacional para praticar QA, com API própria | TypeScript, Node.js |
-| **Automação QA-Playground** | Framework E2E com Page Objects e relatórios Allure | Ruby, Cucumber, Capybara |
-| **dataseed** | Gerador de dados de teste com exportação JSON/CSV | Ruby, Sinatra |
-| **Radar do Congresso** | Explorador de votações da Câmara e do Senado | Elixir, Phoenix LiveView, PostgreSQL |
-| **Mapa de Segurança do Nordeste** | Indicadores de segurança pública do Nordeste no mapa | Elixir, Phoenix LiveView, Leaflet |
+| [**AI Network Guardian**](https://github.com/David-Nascimento/AI-Network-Guardian) | Monitoramento de rede com alertas, anomalias e assistente de IA local | Python, FastAPI, React, Ollama |
+| [**QA AI Agent**](https://david-nascimento.github.io/qa-ai-agent-demo/) | Portal de qualidade de pipelines com agente de IA (demo) | JavaScript, Jenkins, Jira |
+| [**Ruby E2E Framework**](https://github.com/David-Nascimento/ruby-e2e-framework) | Framework E2E com Page Objects, Allure e CI | Ruby, Cucumber, Selenium |
+| [**QA-Playground**](https://github.com/David-Nascimento/QA-Playground) | Plataforma educacional para praticar QA, com API própria | TypeScript, Node.js |
+| [**dataseed**](https://github.com/David-Nascimento/dataseed) | Gerador de dados de teste com exportação JSON/CSV | Ruby, Sinatra |
+| [**Radar do Congresso**](https://github.com/David-Nascimento/radar_congresso) | Explorador de votações da Câmara e do Senado | Elixir, Phoenix LiveView, PostgreSQL |
